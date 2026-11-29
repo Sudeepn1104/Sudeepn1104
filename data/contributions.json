@@ -5,40 +5,8 @@
    "name": "Sudeep Nayak",
    "contributionsCollection": {
     "contributionCalendar": {
-     "totalContributions": 217,
+     "totalContributions": 220,
      "weeks": [
-      {
-       "contributionDays": [
-        {
-         "date": "2025-11-23",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-11-24",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-11-25",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-11-26",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-11-27",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-11-28",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-11-29",
-         "contributionCount": 0
-        }
-       ]
-      },
       {
        "contributionDays": [
         {
@@ -1699,7 +1667,15 @@
         },
         {
          "date": "2026-11-28",
-         "contributionCount": 3
+         "contributionCount": 6
+        }
+       ]
+      },
+      {
+       "contributionDays": [
+        {
+         "date": "2026-11-29",
+         "contributionCount": 0
         }
        ]
       }
@@ -1708,6 +1684,30 @@
    },
    "repositories": {
     "nodes": [
+     {
+      "name": "Sudeepn1104.github.io",
+      "description": null,
+      "url": "https://github.com/Sudeepn1104/Sudeepn1104.github.io",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "pushedAt": "2026-11-28T15:26:53Z",
+      "isFork": false,
+      "primaryLanguage": {
+       "name": "HTML"
+      }
+     },
+     {
+      "name": "Sudeepn1104",
+      "description": "Profile ",
+      "url": "https://github.com/Sudeepn1104/Sudeepn1104",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "pushedAt": "2026-11-28T12:13:49Z",
+      "isFork": false,
+      "primaryLanguage": {
+       "name": "Python"
+      }
+     },
      {
       "name": "MLOPs-Observatory",
       "description": "Streamlit dashboard that detects data drift (PSI, KS) and triggers model retraining",
@@ -1730,30 +1730,6 @@
       "isFork": false,
       "primaryLanguage": {
        "name": "Python"
-      }
-     },
-     {
-      "name": "Sudeepn1104",
-      "description": "Profile ",
-      "url": "https://github.com/Sudeepn1104/Sudeepn1104",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "pushedAt": "2026-11-27T13:00:42Z",
-      "isFork": false,
-      "primaryLanguage": {
-       "name": "Python"
-      }
-     },
-     {
-      "name": "Sudeepn1104.github.io",
-      "description": null,
-      "url": "https://github.com/Sudeepn1104/Sudeepn1104.github.io",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "pushedAt": "2026-11-26T16:15:50Z",
-      "isFork": false,
-      "primaryLanguage": {
-       "name": "HTML"
       }
      },
      {
