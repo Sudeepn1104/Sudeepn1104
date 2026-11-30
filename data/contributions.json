@@ -5,7 +5,7 @@
    "name": "Sudeep Nayak",
    "contributionsCollection": {
     "contributionCalendar": {
-     "totalContributions": 220,
+     "totalContributions": 222,
      "weeks": [
       {
        "contributionDays": [
@@ -1675,6 +1675,10 @@
        "contributionDays": [
         {
          "date": "2026-11-29",
+         "contributionCount": 2
+        },
+        {
+         "date": "2026-11-30",
          "contributionCount": 0
         }
        ]
@@ -1690,7 +1694,7 @@
       "url": "https://github.com/Sudeepn1104/Sudeepn1104.github.io",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-11-28T15:26:53Z",
+      "pushedAt": "2026-11-29T15:53:30Z",
       "isFork": false,
       "primaryLanguage": {
        "name": "HTML"
@@ -1702,7 +1706,7 @@
       "url": "https://github.com/Sudeepn1104/Sudeepn1104",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-11-28T12:13:49Z",
+      "pushedAt": "2026-11-29T12:26:56Z",
       "isFork": false,
       "primaryLanguage": {
        "name": "Python"
