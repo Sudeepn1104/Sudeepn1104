@@ -5,7 +5,7 @@
    "name": "Sudeep Nayak",
    "contributionsCollection": {
     "contributionCalendar": {
-     "totalContributions": 230,
+     "totalContributions": 263,
      "weeks": [
       {
        "contributionDays": [
@@ -1695,7 +1695,11 @@
         },
         {
          "date": "2026-12-04",
-         "contributionCount": 0
+         "contributionCount": 1
+        },
+        {
+         "date": "2026-12-05",
+         "contributionCount": 32
         }
        ]
       }
@@ -1705,12 +1709,36 @@
    "repositories": {
     "nodes": [
      {
+      "name": "elderecho",
+      "description": "Kannada voice AI companion for elderly parents living alone, built on AWS Bedrock + HeyKoala.",
+      "url": "https://github.com/Sudeepn1104/elderecho",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "pushedAt": "2026-12-05T12:18:46Z",
+      "isFork": false,
+      "primaryLanguage": {
+       "name": "HTML"
+      }
+     },
+     {
+      "name": "MLOPs-Observatory",
+      "description": "Streamlit dashboard that detects data drift (PSI, KS) and triggers model retraining",
+      "url": "https://github.com/Sudeepn1104/MLOPs-Observatory",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "pushedAt": "2026-12-05T10:06:22Z",
+      "isFork": false,
+      "primaryLanguage": {
+       "name": "Python"
+      }
+     },
+     {
       "name": "imposter-game",
       "description": "Imposter: secret-word party game, each player on their own phone (English/Kannada words)",
       "url": "https://github.com/Sudeepn1104/imposter-game",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-12-03T14:51:00Z",
+      "pushedAt": "2026-12-04T10:08:08Z",
       "isFork": false,
       "primaryLanguage": {
        "name": "JavaScript"
@@ -1722,7 +1750,7 @@
       "url": "https://github.com/Sudeepn1104/Sudeepn1104",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-12-03T02:59:55Z",
+      "pushedAt": "2026-12-04T04:44:08Z",
       "isFork": false,
       "primaryLanguage": {
        "name": "Python"
@@ -1738,18 +1766,6 @@
       "isFork": false,
       "primaryLanguage": {
        "name": "HTML"
-      }
-     },
-     {
-      "name": "MLOPs-Observatory",
-      "description": "Streamlit dashboard that detects data drift (PSI, KS) and triggers model retraining",
-      "url": "https://github.com/Sudeepn1104/MLOPs-Observatory",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "pushedAt": "2026-11-28T10:07:18Z",
-      "isFork": false,
-      "primaryLanguage": {
-       "name": "Python"
       }
      },
      {
