@@ -5,40 +5,8 @@
    "name": "Sudeep Nayak",
    "contributionsCollection": {
     "contributionCalendar": {
-     "totalContributions": 263,
+     "totalContributions": 308,
      "weeks": [
-      {
-       "contributionDays": [
-        {
-         "date": "2025-11-30",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-01",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-02",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-03",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-04",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-05",
-         "contributionCount": 0
-        },
-        {
-         "date": "2025-12-06",
-         "contributionCount": 0
-        }
-       ]
-      },
       {
        "contributionDays": [
         {
@@ -1699,7 +1667,15 @@
         },
         {
          "date": "2026-12-05",
-         "contributionCount": 32
+         "contributionCount": 51
+        }
+       ]
+      },
+      {
+       "contributionDays": [
+        {
+         "date": "2026-12-06",
+         "contributionCount": 26
         }
        ]
       }
@@ -1714,10 +1690,22 @@
       "url": "https://github.com/Sudeepn1104/elderecho",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-12-05T12:18:46Z",
+      "pushedAt": "2026-12-06T05:18:28Z",
       "isFork": false,
       "primaryLanguage": {
-       "name": "HTML"
+       "name": "Python"
+      }
+     },
+     {
+      "name": "Sudeepn1104",
+      "description": "Profile ",
+      "url": "https://github.com/Sudeepn1104/Sudeepn1104",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "pushedAt": "2026-12-05T12:31:06Z",
+      "isFork": false,
+      "primaryLanguage": {
+       "name": "Python"
       }
      },
      {
@@ -1742,18 +1730,6 @@
       "isFork": false,
       "primaryLanguage": {
        "name": "JavaScript"
-      }
-     },
-     {
-      "name": "Sudeepn1104",
-      "description": "Profile ",
-      "url": "https://github.com/Sudeepn1104/Sudeepn1104",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "pushedAt": "2026-12-04T04:44:08Z",
-      "isFork": false,
-      "primaryLanguage": {
-       "name": "Python"
       }
      },
      {
