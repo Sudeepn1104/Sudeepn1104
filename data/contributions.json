@@ -5,7 +5,7 @@
    "name": "Sudeep Nayak",
    "contributionsCollection": {
     "contributionCalendar": {
-     "totalContributions": 308,
+     "totalContributions": 309,
      "weeks": [
       {
        "contributionDays": [
@@ -1696,6 +1696,10 @@
         {
          "date": "2026-12-11",
          "contributionCount": 0
+        },
+        {
+         "date": "2026-12-12",
+         "contributionCount": 1
         }
        ]
       }
@@ -1705,12 +1709,36 @@
    "repositories": {
     "nodes": [
      {
+      "name": "Sudeepn1104.github.io",
+      "description": null,
+      "url": "https://github.com/Sudeepn1104/Sudeepn1104.github.io",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "pushedAt": "2026-12-12T14:17:41Z",
+      "isFork": false,
+      "primaryLanguage": {
+       "name": "HTML"
+      }
+     },
+     {
+      "name": "MLOPs-Observatory",
+      "description": "Streamlit dashboard that detects data drift (PSI, KS) and triggers model retraining",
+      "url": "https://github.com/Sudeepn1104/MLOPs-Observatory",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "pushedAt": "2026-12-12T10:07:01Z",
+      "isFork": false,
+      "primaryLanguage": {
+       "name": "Python"
+      }
+     },
+     {
       "name": "Sudeepn1104",
       "description": "Profile ",
       "url": "https://github.com/Sudeepn1104/Sudeepn1104",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-12-10T18:49:05Z",
+      "pushedAt": "2026-12-11T20:00:22Z",
       "isFork": false,
       "primaryLanguage": {
        "name": "Python"
@@ -1729,18 +1757,6 @@
       }
      },
      {
-      "name": "MLOPs-Observatory",
-      "description": "Streamlit dashboard that detects data drift (PSI, KS) and triggers model retraining",
-      "url": "https://github.com/Sudeepn1104/MLOPs-Observatory",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "pushedAt": "2026-12-05T10:06:22Z",
-      "isFork": false,
-      "primaryLanguage": {
-       "name": "Python"
-      }
-     },
-     {
       "name": "imposter-game",
       "description": "Imposter: secret-word party game, each player on their own phone (English/Kannada words)",
       "url": "https://github.com/Sudeepn1104/imposter-game",
@@ -1750,18 +1766,6 @@
       "isFork": false,
       "primaryLanguage": {
        "name": "JavaScript"
-      }
-     },
-     {
-      "name": "Sudeepn1104.github.io",
-      "description": null,
-      "url": "https://github.com/Sudeepn1104/Sudeepn1104.github.io",
-      "stargazerCount": 0,
-      "forkCount": 0,
-      "pushedAt": "2026-11-30T16:54:31Z",
-      "isFork": false,
-      "primaryLanguage": {
-       "name": "HTML"
       }
      },
      {
