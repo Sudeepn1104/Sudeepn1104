@@ -5,7 +5,7 @@
    "name": "Sudeep Nayak",
    "contributionsCollection": {
     "contributionCalendar": {
-     "totalContributions": 310,
+     "totalContributions": 313,
      "weeks": [
       {
        "contributionDays": [
@@ -1680,6 +1680,10 @@
         {
          "date": "2026-12-28",
          "contributionCount": 0
+        },
+        {
+         "date": "2026-12-29",
+         "contributionCount": 3
         }
        ]
       }
@@ -1689,12 +1693,24 @@
    "repositories": {
     "nodes": [
      {
+      "name": "iris-practice",
+      "description": null,
+      "url": "https://github.com/Sudeepn1104/iris-practice",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "pushedAt": "2026-12-29T06:28:46Z",
+      "isFork": false,
+      "primaryLanguage": {
+       "name": "Python"
+      }
+     },
+     {
       "name": "Sudeepn1104",
       "description": "Profile ",
       "url": "https://github.com/Sudeepn1104/Sudeepn1104",
       "stargazerCount": 0,
       "forkCount": 0,
-      "pushedAt": "2026-12-27T10:40:03Z",
+      "pushedAt": "2026-12-28T12:16:01Z",
       "isFork": false,
       "primaryLanguage": {
        "name": "Python"
